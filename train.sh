@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0,1,2,5 python -u train.py > train.log 2>&1 &

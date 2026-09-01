@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=1 nohup python -u test.py --checkpoint /data1/zhuzhidong/Programs/BIXUFinal/all_outputs/final_outputs/ckpt/epoch=20-step=23604.ckpt --output_path output_test_20 > test_outtest_20.log 2>&1 &

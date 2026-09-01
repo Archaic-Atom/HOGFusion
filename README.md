@@ -1,11 +1,12 @@
-# Structure Reliability Guided Infrared-Visible Image Fusion for Multi-Degradation Drone Imagery
+# HOGFusion: Structure Reliability Guided Infrared-Visible Image Fusion under All-in-One Degradations
 
-The Paper is under review. The source code will be released after the paper is accepted.
+The Paper is under review.
 
-We have already released our proposed MCMD-DroneVehicle.
+We have already released our proposed MCMD-DroneVehicle Benchmark, Codes and Pretrained checkpoints.
 
 ## News
 
+- The Codes and Pretrained checkpoints are now publicly available.
 - The **MCMD-DroneVehicle** benchmark is now publicly available.
 - The training and testing code will be released after paper acceptance.
 
@@ -23,6 +24,10 @@ The **MCMD-DroneVehicle** dataset is publicly available on Baidu Netdisk.
 
 - [Download MCMD-DroneVehicle.zip](https://pan.baidu.com/s/1Yp--wa423YPfwYPDnduBMg?pwd=ukd5)
 - Extraction code: `ukd5`
+
+The **Pretrained checkpoints** is publicly available on Google Driver.
+
+- [DOwnload Pretrained.ckpt](https://drive.google.com/file/d/1HElkQNTiEj9Fnv58hs9zavC5d1HVjZcE/view?usp=drive_link)
 
 ## License
 

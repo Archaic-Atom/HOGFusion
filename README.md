@@ -27,7 +27,7 @@ The **MCMD-DroneVehicle** dataset is publicly available on Baidu Netdisk.
 
 The **Pretrained checkpoints** is publicly available on Google Driver.
 
-- [DOwnload Pretrained.ckpt](https://drive.google.com/file/d/1HElkQNTiEj9Fnv58hs9zavC5d1HVjZcE/view?usp=drive_link)
+- [Download Pretrained.ckpt](https://drive.google.com/file/d/1HElkQNTiEj9Fnv58hs9zavC5d1HVjZcE/view?usp=drive_link)
 
 ## License
 

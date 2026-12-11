@@ -1,5 +1,5 @@
 <h1 align="center">
-[Information Fusion 2027] HOGFusion: Structure Reliability Guided Infrared-Visible Image Fusion under All-in-One Degradations
+HOGFusion: Structure Reliability Guided Infrared-Visible Image Fusion under All-in-One Degradations
 </h1>
 
 We have already released our proposed MCMD-DroneVehicle Benchmark, Codes and Pretrained checkpoints.

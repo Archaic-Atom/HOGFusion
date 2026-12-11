@@ -1,11 +1,12 @@
-# HOGFusion: Structure Reliability Guided Infrared-Visible Image Fusion under All-in-One Degradations
-
-The Paper is under review.
+<h1 align="center">
+[Information Fusion 2027] HOGFusion: Structure Reliability Guided Infrared-Visible Image Fusion under All-in-One Degradations
+</h1>
 
 We have already released our proposed MCMD-DroneVehicle Benchmark, Codes and Pretrained checkpoints.
 
 ## News
 
+- The paper is accepted by Information Fusion.
 - The Codes and Pretrained checkpoints are now publicly available.
 - The **MCMD-DroneVehicle** benchmark is now publicly available.
 - The training and testing code will be released after paper acceptance.
@@ -35,6 +36,21 @@ The dataset is released for academic research only. Commercial use is not permit
 
 ## Acknowledgement
 We thank the authors of HOGFormer, DroneVehicle for their open-source contributions.
+
+## Citation
+If you use HOGFusion in your work, please use the following BibTeX entries:
+```bibtex
+@article{ZHU2027105030,
+  title = {HOGFusion: Structure reliability guided infrared-visible image fusion under all-in-one degradations},
+  author = {Zhidong Zhu and Bangshu Xiong and Shuzhen Yu and Jinhao Zhu and Wei Li and Jiujiu Chen and Qiaofeng Ou},
+  journal = {Information Fusion},
+  volume = {141},
+  pages = {105030},
+  year = {2027},
+  doi = {https://doi.org/10.1016/j.inffus.2026.105030}
+}
+```
+
 
 ## Contact
 
